@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+dist/
+ff8_field_importer.zip
+render_*.png
+bg_dump.png
+diag_*.png
+diag_*.py
